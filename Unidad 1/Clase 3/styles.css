@@ -1,0 +1,23 @@
+/* Selector de etiqueta */
+h1{
+    text-align: center;
+}
+
+/* Selector de clase */
+.parrafo {
+    text-align: justify;
+    color: brown;
+}
+
+/* Selector de ID */
+#h2-selector {
+    color: green;
+}
+
+/* Propiedades mas comunes */
+.parrafo{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    /* fonts-google.com para buscar mas infografias*/
+    
+}

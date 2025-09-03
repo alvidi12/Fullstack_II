@@ -1,0 +1,57 @@
+/* Reseteo */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Layout general */
+.layout{
+    display: grid;
+/* Definir el area de la gri con nombres */
+grid-template-areas:"encabezado encabezado" 
+                    "menu contenido"
+                    "pie pie";
+
+/* Definamos las columnas:
+- primera columna : 200px y *
+- Segunda columna: flexible = utiliza el resto del espacio */
+grid-template-columns: 200px 1fr;
+
+/* Definir filas
+1ra fila: utiliza alto del encabezado
+2da fila: flexible 1 fraccion
+3ra fila: auto footer*/
+grid-template-rows: auto 1fr auto;
+min-height: 100vh;
+font-family: sans-serif;
+}
+
+.encabezado{
+    grid-area: encabezado;
+    background-color: #52ff80;
+    color: blue;
+    padding: 30px;
+    font-size: 24px;
+    text-align: center;
+}
+
+.menu{
+    grid-area: menu;
+    background-color: rgb(106, 0, 255);
+    padding: 20px;
+    color: tomato;
+}
+
+.contenido{
+    grid-area: contenido;
+    background-color: rgb(255, 183, 0);
+    padding: 20px;
+}
+
+.pie{
+    grid-area: pie;
+    background-color: rgb(64, 170, 161);
+    color: rgba(0, 0, 255, 0.512);
+    padding: 20px;
+}

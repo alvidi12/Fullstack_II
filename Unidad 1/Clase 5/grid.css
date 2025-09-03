@@ -1,0 +1,30 @@
+body{
+    font-family: sans-serif;
+    background-color: rgba(209, 225, 157, 0.612);
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    color:rgba(72, 72, 138, 0.549);
+    margin-bottom: 30px;
+}
+
+.grid-tarjetas{
+    /* Avtivamos el modo grilla */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    max-width: 1000px;
+    gap: 20px;
+    margin: 0 auto;
+}
+
+.tarjeta{
+    background-color: tomato;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.578);
+}

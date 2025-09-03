@@ -1,0 +1,101 @@
+.texto{
+    font-family: "MedievalSharp", cursive;
+/* Clamp Adminte cambios de medidas en la pantalla de forma automatico
+    6 del ancho de la pantalla, min 20px, max 70px*/
+    font-size: clamp(20px, 6vw, 70px);
+}
+
+.container{
+    color: white;
+}
+
+.caja{
+    width: 100%;
+    height: 100vh;
+    background: #84c1d9;
+    background: linear-gradient(90deg, rgb(21, 68, 87) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    transition: font-size 0.3s ease;
+}
+
+    /*Media Queries @media 
+    Pantallas pequeñas: smartphone*/
+
+    @media(max-width: 576px){
+        .caja{
+            background: #833AB4;
+            background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+            transition: background 0.3s ease;
+        }
+        .texto{
+            font-size: clamp(23px);
+            transition: font-size 0.3s ease;
+        }
+    }
+
+    /*Pantallas medias: tablet pequeñas*/
+    @media(min-width: 577px) and (max-width: 768px){
+        .caja{
+            background: #020024;
+            background: linear-gradient(90deg, rgba(2, 0, 36, 1)); 
+            transition: font-size 0.3s ease;
+        }
+        .texto{
+            font-size: 30px;
+            transition: font-size 0.3s ease;
+        }
+    }
+
+    /*Pantallas grandes: tablet grandes o Ipad*/
+    @media(min-width: 769px) and (max-width: 992px){
+        .caja{
+            background: #020024;
+            background: linear-gradient(90deg, rgb(221, 124, 21) 0%, rgb(0, 0, 0) 100%);
+            transition: font-size 0.3s ease;
+        }
+        .texto{
+            font-size: 40px;
+            transition: font-size 0.3s ease;
+        }
+
+        /* Laptops */
+    @media(min-width: 993px) and (max-width: 1200px){
+        .caja{
+        background: (90deg, #f8ff00 0%, #3ad59f 100%);
+        transition: font-size 0.3s ease;
+        }
+        .texto{
+            font-size: 50px;
+            transition: font-size 0.3s ease;
+        }
+    }
+
+    /*Desktop mediano*/
+    @media(min-width: 1201px) and (max-width: 1400px){
+        .caja{
+            background: #1c92d2;
+            background: linear-gradient(90deg, #d21c6e 0%, #6ab30b 100%);
+            transition: font-size 0.3s ease;
+        }
+        .texto{
+            font-size: 60px;
+            transition: font-size 0.3s ease;
+        }
+    }
+
+    /*Desktop grande 27''*/
+    @media(min-width: 1401px){
+        .caja{
+            background: (90deg, #fcff9e 0%, #c67700 100%);
+            transition: font-size 0.3s ease;
+        }
+        .texto{
+            font-size: 70px;
+            transition: font-size 0.3s ease;
+        }
+    }
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduccion a Bootstrap 5.3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"></head>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <body>
+        <!-- Menu -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+
+                <a href="index.html" class="navbar-brand">Mi sitio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse"  id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="">Proyecto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="">Contacto</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Contenedor principal fel o con GRID -->
+         <div class="container my-5">
+            <!-- Cabezera -->
+             <div class="text-center mb-5">
+                <h1 class="text-primary">Bienvenido a Bootstrap versión 5.3</h1>
+                <p class="lead">Este es un ejemplo básico de Bootstrap</p>
+                <span class="badge bg-success">Versión educativa de Duoc UC</span>
+            </div>
+            <!-- Alertas -->
+             <div class="alert alert-warning text-center">Ten paciencia, estamos aprenciendo Bootstrap</div>
+             <!-- Grilla o GRID de 3 columnas -->
+              <div class="row">
+                <!-- Columna 1 -->
+                 <div class="col-md-4"> <!-- md = tamaño de la tarjeta -->
+                    <div class="card mb-4">
+                        <img class="card-img-top" src="https://wanderthehimalayas.com/wp-content/uploads/2016/05/valley-of-flowers-from-top.jpg" alt="Imagen de un valle">
+                        <div class="card-body">
+                            <h5 class="card-title">Artículo de Blog 1</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti assumenda, illo, harum, voluptatibus recusandae inventore ipsa vitae delectus voluptatem voluptates rerum error autem explicabo! Obcaecati delectus corporis fugit optio vero?</p>
+                            <a href="" class="btn btn-outline-primary">Ver más</a>
+                        </div>
+                    </div>
+                 </div>
+                 <!-- Columna 2 -->
+                  <div class="col-md-4">
+                    <div class="card mb-4">
+                        <img class="card-img-top" src="https://wanderthehimalayas.com/wp-content/uploads/2016/05/valley-of-flowers-from-top.jpg" alt="Imagen de un valle">
+                        <div class="card-body">
+                            <h5 class="card-title">Artículo de Blog 1</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti assumenda, illo, harum, voluptatibus recusandae inventore ipsa vitae delectus voluptatem voluptates rerum error autem explicabo! Obcaecati delectus corporis fugit optio vero?</p>
+                            <a href="" class="btn btn-outline-primary">Ver más</a>
+                        </div>
+                    </div>
+                 </div>
+                 <!-- Columna 3 -->
+                  <div class="col-md-4">
+                    <div class="card mb-4">
+                        <img class="card-img-top" src="https://wanderthehimalayas.com/wp-content/uploads/2016/05/valley-of-flowers-from-top.jpg" alt="Imagen de un valle">
+                        <div class="card-body">
+                            <h5 class="card-title">Artículo de Blog 1</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti assumenda, illo, harum, voluptatibus recusandae inventore ipsa vitae delectus voluptatem voluptates rerum error autem explicabo! Obcaecati delectus corporis fugit optio vero?</p>
+                            <a href="" class="btn btn-outline-primary">Ver más</a>
+                        </div>
+                    </div>
+                 </div>
+                 
+              </div>
+              <!-- Fin del row -->
+
+              <!-- Tabla responsive -->
+               <h2 class="mt-5">Ranking jugadores Citt Play</h2>
+               <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>#</th>
+                            <th>Jugador</th>
+                            <th>Puntaje</th>
+                            <th>Resultado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Andy</td>
+                            <td>9997</td>
+                            <td><span class="badge bg-danger">Perdedor
+                            </span></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>X</td>
+                            <td>10000</td>
+                            <td><span class="badge bg-success">Ganador
+                            </span></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Campo</td>
+                            <td>9999</td>
+                            <td><span class="badge bg-warning">Casi gana
+                            </span></td>
+                        </tr>
+                    </tbody>
+                </table>
+               </div>
+               <!-- Fin tabla -->
+
+               <!-- Formulario -->
+                <h2 class="mt-5">Formulario de contacto</h2>
+                <form action="" class="row g-3">
+                    <div class="col-md-6">
+                        <label for="" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="" class="form-label">Correo</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+                    <div col-md-12>
+                        <label for="" class="form-label">Mensaje</label>
+                        <textarea class="form-control" id="" required></textarea>
+                    </div>
+                    <div class="col-md-12">
+                        <button class="btn btn-info">Enviar formulario</button>
+                    </div>
+                    <!-- Insert Accordeon -->
+                </form>
+                
+         </div>
+            <!-- Fin contenedor principal -->
+        
+        <footer class="bg-dark text-white text-center py-4 mt-5">
+            <p>&copy; Todos los derechos reservado a la sección de Endy 🦖</p>
+        </footer>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML clase 2</title>
+    <!--Favicon-->
+    <link rel="shortcut icon" href="https://www.duoc.cl/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>HTML Clase 2</h1>
+    <h2>Block - inline</h2>
+    <div style="background-color: red; display: inline;">Soy un elemento en bloque "Block"
+    </div>
+
+    <span style="background-color:chartreuse; display: block">soy un elemento en linea "inline"</span>
+    <span style="background-color:yellow">soy un elemento en linea "inline"</span>
+    <span style="background-color:chartreuse; display: block">soy un elemento en linea "inline"</span>
+
+    <canvas id="miCanvas" width="300" height="150" style="border: 5px dashed black;">
+    </canvas>
+
+    <script>
+        //Obtener el id del canvas
+        var canvas = document.getElementById("miCanvas");
+
+        //Obtener el contexto del canvas en 2 dimensiones
+        var ctx = canvas.getContext("2d");
+
+        //Dibujar dentro de canvas rectangulo
+        ctx.fillStyle = "red"; //Color de relleno
+        ctx.fillRect(50, 70, 200, 70); //x, y, ancho, alto
+
+        //Dibujar un rectangulo azul
+        ctx.strokeStyle = "blue";
+        ctx.strokeRect(75, 80, 150, 50); //x, y, ancho, alto
+
+        //Escribir texto
+        ctx.font = "16px Arial"; //Estilo de fuente y tamaño
+        ctx.fillStyle = "green";
+        ctx.fillText("Hola Canvas!!!!!", 80, 100); //Texto, x, y
+    </script>
+
+
+</body>
+</html>
